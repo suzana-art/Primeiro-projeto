@@ -1,4 +1,4 @@
-echo "# Primeiro-projeto" > README.md
+type text > README.md
 ::git init
 git add . -v
 git commit -m "first commit"
